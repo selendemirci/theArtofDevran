@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yıldızladığın eserlerden oluşan kişisel koleksiyonun.">
+  <title>Koleksiyonum — theArtofDevran</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-baslik">
+    <div class="site-baslik__ic">
+      <a class="logo" href="index.html" aria-label="theArtofDevran ana sayfa">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span class="logo__yazi">theArtofDevran</span>
+      </a>
+
+      <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Harita</a></li>
+          <li><a href="akimlar.html">Akımlar</a></li>
+          <li><a href="ressamlar.html">Ressamlar</a></li>
+          <li><a href="koleksiyonum.html" aria-current="page">Koleksiyonum</a></li>
+          <li><a href="eser-oner.html">Eser Öner</a></li>
+        </ul>
+        <div class="arama" role="search">
+          <label class="gizli" for="site-arama">Eser veya ressam ara</label>
+          <input type="search" id="site-arama" placeholder="Eser ya da ressam ara…" autocomplete="off">
+          <ul class="arama__sonuclar" id="arama-sonuclari" hidden></ul>
+        </div>
+        <button class="tema-dugme" type="button" aria-pressed="true" aria-label="Gündüz temasına geç">
+          <span class="tema-dugme__ikon" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="giris">
+      <p class="ust-baslik">Kişisel galerin</p>
+      <h1>Koleksiyonum</h1>
+      <p class="giris__metin">Bir eserin köşesindeki yıldıza bastığında o eser buraya asılır. Koleksiyonun bu tarayıcıda saklanır; siteye geri döndüğünde seni bekliyor olacak.</p>
+    </section>
+
+    <div class="susleme" aria-hidden="true">❦</div>
+
+    <section aria-labelledby="koleksiyon-basligi">
+      <div class="koleksiyon-ust">
+        <h2 id="koleksiyon-basligi">Duvarındaki tablolar <span id="koleksiyon-sayac" class="rozet">0</span></h2>
+        <div class="koleksiyon-ust__eylemler">
+          <label class="gizli" for="koleksiyon-sirala">Sırala</label>
+          <select id="koleksiyon-sirala">
+            <option value="eklenme">Eklenme sırası</option>
+            <option value="yil">Yıla göre</option>
+            <option value="ressam">Ressama göre</option>
+          </select>
+          <button type="button" class="dugme dugme--ikincil" id="koleksiyonu-temizle">Duvarı boşalt</button>
+        </div>
+      </div>
+      <div id="koleksiyon-galeri"></div>
+    </section>
+</main>
+
+  <footer class="site-alt">
+    <p>theArtofDevran · Yüzyılların resim atlası</p>
+    <p class="site-alt__kucuk">Görseller: Wikipedia &amp; Wikimedia Commons (kamu malı eserler) · Tarihî sınırlar: historical-basemaps (GPL-3.0)</p>
+  </footer>
+
+  <script src="data/data.js"></script>
+  <script src="js/ortak.js"></script>
+  <script src="js/met.js"></script>
+  <script src="js/koleksiyon.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Seçilen yüzyılda bir devletin topraklarında yapılmış ünlü resimler.">
+  <title>Devlet — theArtofDevran</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-baslik">
+    <div class="site-baslik__ic">
+      <a class="logo" href="index.html" aria-label="theArtofDevran ana sayfa">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span class="logo__yazi">theArtofDevran</span>
+      </a>
+
+      <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="ana-menu" aria-label="Menüyü aç">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="ana-menu" id="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html">Harita</a></li>
+          <li><a href="akimlar.html">Akımlar</a></li>
+          <li><a href="ressamlar.html">Ressamlar</a></li>
+          <li><a href="koleksiyonum.html">Koleksiyonum</a></li>
+          <li><a href="eser-oner.html">Eser Öner</a></li>
+        </ul>
+        <div class="arama" role="search">
+          <label class="gizli" for="site-arama">Eser veya ressam ara</label>
+          <input type="search" id="site-arama" placeholder="Eser ya da ressam ara…" autocomplete="off">
+          <ul class="arama__sonuclar" id="arama-sonuclari" hidden></ul>
+        </div>
+        <button class="tema-dugme" type="button" aria-pressed="true" aria-label="Gündüz temasına geç">
+          <span class="tema-dugme__ikon" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <nav class="kirinti" aria-label="Konum">
+      <ol>
+        <li><a href="index.html" id="kirinti-harita">Harita</a></li>
+        <li id="kirinti-yuzyil">…</li>
+        <li aria-current="page" id="kirinti-devlet">…</li>
+      </ol>
+    </nav>
+
+    <section class="ulke-ust" aria-labelledby="ulke-basligi">
+      <div class="ulke-ust__yazi">
+        <p class="ust-baslik" id="ulke-yuzyil">…</p>
+        <h1 id="ulke-basligi">Yükleniyor…</h1>
+        <p class="ulke-ust__ozgun" id="ulke-ozgun"></p>
+        <p class="giris__metin" id="ulke-ozet"></p>
+        <a class="dugme dugme--ikincil" id="haritaya-don" href="index.html">← Haritaya dön</a>
+      </div>
+      <figure class="ulke-silueti">
+        <div id="ulke-silueti" class="ulke-silueti__harita"></div>
+        <figcaption>Dönemin sınırları içinde; ⊙ işaretleri eserlerin yapıldığı şehirler</figcaption>
+      </figure>
+    </section>
+
+    <div class="susleme" aria-hidden="true">❦</div>
+
+    <section aria-labelledby="eserler-basligi">
+      <h2 id="eserler-basligi" class="gizli">Eserler</h2>
+      <div class="sekmeler" role="tablist" aria-label="Ressama göre süz" id="ressam-sekmeleri"></div>
+      <div id="ulke-galeri" role="tabpanel" aria-labelledby="eserler-basligi"></div>
+    </section>
+
+    <section class="met-bolumu" aria-labelledby="met-basligi" id="met-bolumu" hidden>
+      <div class="met-bolumu__ust">
+        <h2 id="met-basligi">Met Müzesi koleksiyonundan</h2>
+        <p class="not">The Metropolitan Museum of Art'ın açık API'sinden canlı olarak getirilir (kamu malı eserler).</p>
+      </div>
+      <div id="met-galeri"></div>
+      <div class="met-daha"><button type="button" class="dugme dugme--ikincil" id="met-daha" hidden>Daha fazla eser getir</button></div>
+    </section>
+</main>
+
+  <footer class="site-alt">
+    <p>theArtofDevran · Yüzyılların resim atlası</p>
+    <p class="site-alt__kucuk">Görseller: Wikipedia &amp; Wikimedia Commons (kamu malı eserler) · Tarihî sınırlar: historical-basemaps (GPL-3.0)</p>
+  </footer>
+
+  <script src="data/data.js"></script>
+  <script src="js/ortak.js"></script>
+  <script src="js/met.js"></script>
+  <script src="js/ulke.js"></script>
+</body>
+</html>
