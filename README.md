@@ -104,7 +104,18 @@ Kullanıcı girdisi ve dışarıdan gelen bütün metinler ekrana `textContent` 
 
 ## Ekran görüntüleri
 
-*(Telefon ve masaüstü görünümünden ekran görüntüleri eklenecek.)*
+**Masaüstü**
+
+![Masaüstü: harita sayfası](img/ekran/masaustu-harita.jpg)
+
+![Masaüstü: o yüzyılda eseri olan devletler](img/ekran/masaustu-devletler.jpg)
+
+**Telefon**
+
+<p>
+  <img src="img/ekran/telefon-harita.jpg" alt="Telefon: harita sayfası" width="280">
+  <img src="img/ekran/telefon-menu.jpg" alt="Telefon: açık hamburger menü" width="280">
+</p>
 
 ## Yapay zekâ kullanımı beyanı
 
